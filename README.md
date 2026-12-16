@@ -1,9 +1,7 @@
 
 # MINITOWER MK1
 
-Author: The Matter Forge
-Status: Version 1 Complete
-Date: 01/2026
+**Author:** The Matter Forge | **Status:** Version 1 Complete | **Date:** 01/2026
 
 <img src="photos/showcase.jpg" width="400">
 
