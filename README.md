@@ -4,6 +4,8 @@
 **Status:** Version 1 Complete
 **Date:** 01/2026
 
+<img src="photos/showcase.jpg" width="400">
+
 ## Overview
 
 RASPBERRY PI CYBERDECK
@@ -24,10 +26,4 @@ The way it works is it's got a Raspberry Pi 4 at the core of the project and it 
 
 ## 3D Model
 
-This 3D design was created by me in Fusion 360 and the CAD model was derived from a sketch that I drew to map out the sizing of all the components listed above. I used parametric design to handle all of the sizing for the different elements of the chassis. The 3D printed chassis is all one piece and doesn't require any assembly. 
-
-
-
-
-
-    
+This 3D design was created by me in Fusion 360 and the CAD model was derived from a sketch that I drew to map out the sizing of all the components listed above. I used parametric design to handle all of the sizing for the different elements of the chassis. The 3D printed chassis is all one piece and doesn't require any assembly. It's size is roughly 6 x 6 x 1.75 inches to give you an estimate of how large it is. 
