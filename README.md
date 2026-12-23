@@ -3,7 +3,7 @@
 
 ### **Author:** The Matter Forge 
 #### **Status:** Version 1 Complete
-#### **Date:** 01/2026
+#### PROJECT PERIOD: 10/2025 - 12/2025
 
 <img src="photos/showcase.jpg" width="400">
 
